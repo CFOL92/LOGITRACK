@@ -16,9 +16,9 @@
 // - Evita que el navegador móvil use módulos viejos desde caché
 
 import { state } from "../state.js";
-import { apiGet } from "../api.js?v=20261201";
-import { cargarRutaDesdeAPI } from "../services/routeService.js?v=20261201";
-import { dibujarMapa } from "../services/mapService.js?v=20261201";
+import { apiGet } from "../api.js?v=20261201.2";
+import { cargarRutaDesdeAPI } from "../services/routeService.js?v=20261201.2";
+import { dibujarMapa } from "../services/mapService.js?v=20261201.2";
 import {
   escapeHtml,
   formatoNum,
@@ -30,7 +30,7 @@ import {
   storageGet,
   storageSet,
   storageRemove
-} from "../utils.js?v=20261201";
+} from "../utils.js?v=20261201.2";
 
 const SESSION_KEY = "LOGITRACK_SESSION_V1";
 

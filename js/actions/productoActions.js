@@ -18,8 +18,8 @@
 // - Limpia caches después de actualizar.
 
 import { state } from "../state.js";
-import { apiGet } from "../api.js?v=20261201";
-import { obtenerGPS } from "../services/gpsService.js?v=20261201";
+import { apiGet } from "../api.js?v=20261201.2";
+import { obtenerGPS } from "../services/gpsService.js?v=20261201.2";
 
 let accionProductoEnCurso = false;
 

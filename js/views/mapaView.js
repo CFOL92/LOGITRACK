@@ -20,15 +20,15 @@ import { state } from "../state.js";
 import {
   dibujarMapa,
   refrescarTamanioMapa,
-  centrarMapaRuta,
+  centrarMapaEnRuta as centrarMapaRuta,
   mostrarMapa
-} from "../services/mapService.js?v=20261201";
+} from "../services/mapService.js?v=20261201.2";
 
 import {
   formatoNum,
   escapeHtml,
   toNumber
-} from "../utils.js?v=20261201";
+} from "../utils.js?v=20261201.2";
 
 /**
  * Registra funciones globales para mantener compatibilidad

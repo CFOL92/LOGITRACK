@@ -8,7 +8,7 @@
 // - Expone funciones globales para probar desde consola.
 // - Mantiene cache: "no-store" y parámetro _ts.
 
-import { SHEET_API } from "./config.js?v=20261201";
+import { SHEET_API } from "./config.js?v=20261201.2";
 
 const DEFAULT_TIMEOUT_MS = 30000;
 const API_BUILD = "20261201";

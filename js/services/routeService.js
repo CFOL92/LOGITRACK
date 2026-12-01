@@ -14,12 +14,12 @@
 // - Mantiene ruta histórica pendiente como operativa si soloLectura=false.
 
 import { state } from "../state.js";
-import { apiGet } from "../api.js?v=20261201";
+import { apiGet } from "../api.js?v=20261201.2";
 import {
   cleanEstado,
   toNumber,
   normalizarFechaISO
-} from "../utils.js?v=20261201";
+} from "../utils.js?v=20261201.2";
 
 /**
  * Registra funciones globales útiles mientras seguimos migrando módulos.

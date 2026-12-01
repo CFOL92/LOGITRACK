@@ -18,71 +18,71 @@ import { state } from "./state.js";
 
 import { registrarUtils } from "./utils.js";
 
-import { registrarApiService, verificarConexionAPI } from "./api.js?v=20261201";
+import { registrarApiService, verificarConexionAPI } from "./api.js?v=20261201.2";
 
 import {
   initMap,
   registrarMapService,
   dibujarMapa,
   refrescarTamanioMapa
-} from "./services/mapService.js?v=20261201";
+} from "./services/mapService.js?v=20261201.2";
 
 import {
   registrarGpsService
-} from "./services/gpsService.js?v=20261201";
+} from "./services/gpsService.js?v=20261201.2";
 
 import {
   registrarRouteService
-} from "./services/routeService.js?v=20261201";
+} from "./services/routeService.js?v=20261201.2";
 
 import {
   registrarLoginView,
   inicializarLogin,
   cargarRutaChofer,
   actualizarPanelChofer
-} from "./views/loginView.js?v=20261201";
+} from "./views/loginView.js?v=20261201.2";
 
 import {
   registrarInicioView,
   renderInicio,
   actualizarAppHeader
-} from "./views/inicioView.js?v=20261201";
+} from "./views/inicioView.js?v=20261201.2";
 
 import {
   registrarRutaView,
   renderRuta
-} from "./views/rutaView.js?v=20261201";
+} from "./views/rutaView.js?v=20261201.2";
 
 import {
   registrarMapaView,
   activarVistaMapa,
   ocultarTopPanel,
   actualizarPanelMapa
-} from "./views/mapaView.js?v=20261201";
+} from "./views/mapaView.js?v=20261201.2";
 
 import {
   registrarCierreView,
   renderCierre
-} from "./views/cierreView.js?v=20261201";
+} from "./views/cierreView.js?v=20261201.2";
 
 import {
   registrarEntregaView,
   abrirParada,
   verProductos,
   cerrarPanel
-} from "./views/entregaView.js?v=20261201";
+} from "./views/entregaView.js?v=20261201.2";
 
 import {
   registrarFacturaActions
-} from "./actions/facturaActions.js?v=20261201";
+} from "./actions/facturaActions.js?v=20261201.2";
 
 import {
   registrarProductoActions
-} from "./actions/productoActions.js?v=20261201";
+} from "./actions/productoActions.js?v=20261201.2";
 
 import {
   registrarRutaActions
-} from "./actions/rutaActions.js?v=20261201";
+} from "./actions/rutaActions.js?v=20261201.2";
 
 const FRONTEND_BUILD = "v1.9";
 

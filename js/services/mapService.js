@@ -14,7 +14,7 @@ import {
   escapeHtml,
   escapeAttr,
   formatoNum
-} from "../utils.js?v=20261201";
+} from "../utils.js?v=20261201.2";
 
 let map = null;
 let layerGroup = null;
