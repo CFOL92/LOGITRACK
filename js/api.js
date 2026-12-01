@@ -8,10 +8,10 @@
 // - Expone funciones globales para probar desde consola.
 // - Mantiene cache: "no-store" y parámetro _ts.
 
-import { SHEET_API } from "./config.js?v=1.6";
+import { SHEET_API } from "./config.js?v=20261201";
 
 const DEFAULT_TIMEOUT_MS = 30000;
-const API_BUILD = "v1.6";
+const API_BUILD = "20261201";
 
 /**
  * Registra funciones globales para pruebas rápidas desde consola.
@@ -41,12 +41,12 @@ export async function apiGet(params = {}, options = {}) {
   const url = construirUrlAPI(params);
   const timeoutMs = options.timeoutMs || DEFAULT_TIMEOUT_MS;
 
-  window.LOGITRACK_LAST_API_URL = url;
+  // Keep driver identities, positions and query values out of diagnostics.
+  window.LOGITRACK_LAST_API_URL = `${SHEET_API}?mode=${encodeURIComponent(params.mode || "status")}`;
 
   console.log("LOGITRACK API GET:", {
     build: API_BUILD,
-    url,
-    params
+    mode: params.mode || "status"
   });
 
   const controller = new AbortController();
@@ -59,8 +59,6 @@ export async function apiGet(params = {}, options = {}) {
       cache: "no-store",
       signal: controller.signal
     });
-
-    clearTimeout(timer);
 
     if (!response.ok) {
       throw new Error(`Error HTTP ${response.status}: ${response.statusText}`);
@@ -77,17 +75,15 @@ export async function apiGet(params = {}, options = {}) {
     try {
       data = JSON.parse(text);
     } catch (error) {
-      console.error("Respuesta no JSON:", text);
+      console.error("La API devolvió una respuesta no JSON.");
       throw new Error("La API no devolvió JSON válido.");
     }
 
-    console.log("LOGITRACK API RESPUESTA:", data);
+    console.log("LOGITRACK API RESPUESTA:", { ok: data.ok === true });
 
     return data;
 
   } catch (error) {
-    clearTimeout(timer);
-
     console.error("LOGITRACK API ERROR:", error);
 
     if (error.name === "AbortError") {
@@ -103,6 +99,8 @@ export async function apiGet(params = {}, options = {}) {
       mensaje: error.message || "Error de conexión con LOGITRACK.",
       error: String(error && error.message ? error.message : error)
     };
+  } finally {
+    clearTimeout(timer);
   }
 }
 

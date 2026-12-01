@@ -18,71 +18,71 @@ import { state } from "./state.js";
 
 import { registrarUtils } from "./utils.js";
 
-import { registrarApiService, verificarConexionAPI } from "./api.js?v=1.9";
+import { registrarApiService, verificarConexionAPI } from "./api.js?v=20261201";
 
 import {
   initMap,
   registrarMapService,
   dibujarMapa,
   refrescarTamanioMapa
-} from "./services/mapService.js?v=1.9";
+} from "./services/mapService.js?v=20261201";
 
 import {
   registrarGpsService
-} from "./services/gpsService.js?v=1.9";
+} from "./services/gpsService.js?v=20261201";
 
 import {
   registrarRouteService
-} from "./services/routeService.js?v=1.9";
+} from "./services/routeService.js?v=20261201";
 
 import {
   registrarLoginView,
   inicializarLogin,
   cargarRutaChofer,
   actualizarPanelChofer
-} from "./views/loginView.js?v=1.9";
+} from "./views/loginView.js?v=20261201";
 
 import {
   registrarInicioView,
   renderInicio,
   actualizarAppHeader
-} from "./views/inicioView.js?v=1.9";
+} from "./views/inicioView.js?v=20261201";
 
 import {
   registrarRutaView,
   renderRuta
-} from "./views/rutaView.js?v=1.9";
+} from "./views/rutaView.js?v=20261201";
 
 import {
   registrarMapaView,
   activarVistaMapa,
   ocultarTopPanel,
   actualizarPanelMapa
-} from "./views/mapaView.js?v=1.9";
+} from "./views/mapaView.js?v=20261201";
 
 import {
   registrarCierreView,
   renderCierre
-} from "./views/cierreView.js?v=1.9";
+} from "./views/cierreView.js?v=20261201";
 
 import {
   registrarEntregaView,
   abrirParada,
   verProductos,
   cerrarPanel
-} from "./views/entregaView.js?v=1.9";
+} from "./views/entregaView.js?v=20261201";
 
 import {
   registrarFacturaActions
-} from "./actions/facturaActions.js?v=1.9";
+} from "./actions/facturaActions.js?v=20261201";
 
 import {
   registrarProductoActions
-} from "./actions/productoActions.js?v=1.9";
+} from "./actions/productoActions.js?v=20261201";
 
 import {
   registrarRutaActions
-} from "./actions/rutaActions.js?v=1.9";
+} from "./actions/rutaActions.js?v=20261201";
 
 const FRONTEND_BUILD = "v1.9";
 

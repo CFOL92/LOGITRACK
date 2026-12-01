@@ -23,7 +23,7 @@ import {
   cargarFacturasParada,
   cargarProductosFactura,
   buscarFactura
-} from "../services/routeService.js?v=1.9";
+} from "../services/routeService.js?v=20261201";
 
 import {
   cleanEstado,
@@ -32,7 +32,7 @@ import {
   formatoNum,
   formatoGs,
   toNumber
-} from "../utils.js?v=1.9";
+} from "../utils.js?v=20261201";
 
 const ESTADOS_PRODUCTO = {
   ENTREGADO_TOTAL: "ENTREGADO_TOTAL",

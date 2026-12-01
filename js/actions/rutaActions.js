@@ -16,9 +16,9 @@
 // - Limpia metadata de ruta al cerrar sesión.
 
 import { state } from "../state.js";
-import { apiGet } from "../api.js?v=1.6";
+import { apiGet } from "../api.js?v=20261201";
 import { obtenerGPS } from "../services/gpsService.js";
-import { fechaHoyISO } from "../utils.js?v=1.6";
+import { fechaHoyISO } from "../utils.js?v=20261201";
 
 const SESSION_KEY = "LOGITRACK_SESSION_V1";
 

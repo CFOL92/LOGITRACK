@@ -12,7 +12,7 @@
 // - Evita doble ejecución por doble clic.
 
 import { state } from "../state.js";
-import { apiGet } from "../api.js?v=1.6";
+import { apiGet } from "../api.js?v=20261201";
 import { obtenerGPS } from "../services/gpsService.js";
 
 let accionFacturaEnCurso = false;

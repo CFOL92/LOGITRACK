@@ -22,13 +22,13 @@ import {
   refrescarTamanioMapa,
   centrarMapaRuta,
   mostrarMapa
-} from "../services/mapService.js?v=1.7";
+} from "../services/mapService.js?v=20261201";
 
 import {
   formatoNum,
   escapeHtml,
   toNumber
-} from "../utils.js?v=1.7";
+} from "../utils.js?v=20261201";
 
 /**
  * Registra funciones globales para mantener compatibilidad
